@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+data/raw/
+data/extracted/
+data/dataset/
+models/
+outputs/
+.env
+.vscode/
