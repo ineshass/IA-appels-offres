@@ -1,0 +1,12 @@
+{
+  "model": "LogReg",
+  "accuracy": 0.8875862068965518,
+  "FR_precision": 0.9522,
+  "FR_recall": 0.9056,
+  "FR_f1": 0.9283,
+  "NFR_precision": 0.6784,
+  "NFR_recall": 0.814,
+  "NFR_f1": 0.74,
+  "macro_f1": 0.8341602516469954,
+  "weighted_f1": 0.8912864249393522
+}
